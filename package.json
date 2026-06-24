@@ -47,7 +47,7 @@
         "react-navigation-stack": "^1.10.3"
     },
     "devDependencies": {
-        "@babel/core": "7.6.4",
+        "@babel/core": "7.29.6",
         "@babel/runtime": "7.6.3",
         "@react-native-community/eslint-config": "0.0.3",
         "babel-jest": "24.9.0",
